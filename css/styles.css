@@ -1,0 +1,144 @@
+/*Os import sempre teñen que ir de primeiro*/
+@import url('https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Special+Gothic+Expanded+One&display=swap');
+
+/**, ::after, ::before{
+    box-sizing: border-box;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}*/
+
+:root{
+    --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    --glass-bkg: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.2));
+    --glass-border: 1px solid  rgba(255, 255, 255, 0.2);
+    --primary-color: #3b4f2b;
+    --error-color: #8f353b;
+    --text-primary: #ffffff;
+
+    --font-title: 'Special Gothic Expanded One', 'Arial', 'Segoe UI', sans-serif;
+    --font-family: 'Raleway', sans-serif;
+}
+
+body{
+    font-family: var(--font-family);
+    color:var(--text-primary);
+    display: grid;
+    place-items: center;
+    min-height: 100vh; /*aproveitar 100% alto viewport*/
+    margin: 0 3px 6px 3px; /*top right bottom left*/
+    background: linear-gradient(45deg, #38421bcc, #899667aa),
+    url('../img/fondo1.jpg') no-repeat center center/cover;
+    
+}
+
+header, footer{
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 2rem;
+}
+h1{
+    font-family: var(--font-title);
+    font-size: 2.5rem;
+    font-weight: 50;
+    letter-spacing: 0.05em;
+
+}
+
+h2{
+    font-weight: 200;
+}
+.form-container{
+    background: var(--glass-bg);
+    border: var(--glass-border);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px 0 rgba(92, 109, 65, 0.37);
+    padding: 30px;
+    width: 350px;
+}
+
+.form-container small{
+    display: block;
+    text-align: end;
+
+    padding-bottom: 0.3rem;
+    }
+
+.input-group{
+    margin-bottom:1.5rem ;
+    display: flex;
+    flex-direction: column ;
+
+    & label {
+        margin-bottom: 0.3rem;
+        font-weight: 500;
+    }
+
+    & input, select, textarea {
+        padding: 10px;
+        border: none;
+        border-radius: 4px;
+        font-size: 14px;
+        margin-bottom: 0.3rem;
+
+    }
+
+}
+
+/* placeholder gris (cuando la primera opción está seleccionada) */
+select:invalid {
+    color: #999;
+}
+
+/* color de las opciones seleccionadas (cuando el usuario elige algo) */
+/* opcional: color de la lista desplegable */
+select, select option {
+    color: #333;
+
+}
+
+.input-group:last-of-type {
+    margin-bottom: 0.2rem;
+}
+
+.requerido, .error-message {
+    color: var(--error-color);
+
+}
+
+.error-message {
+    font-size: 0.85rem; 
+    display: none;
+}
+
+
+button {
+        padding: 10px;
+        border: none;
+        border-radius: 4px;
+        margin-bottom: 0.3rem;
+        background-color: var(--primary-color);
+        color: var(--text-primary);
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+        display: block;
+        margin: auto;
+
+        margin-top: 0.5rem;
+
+        &:hover{
+            background-color:#172c08;
+        }
+}
+/*ADAPTAR A DISPOSITIVOS PEQUENOS*/
+@media(max-width:400px){
+    .form-container{
+        width:95%;
+        padding: 10px;
+    }
+}

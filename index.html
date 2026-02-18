@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Dous</title>
+
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    <!--CSS normalize-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Crea a túa conta</h1>
+        <h2>Accede a tódolos nosos recursos</h2>
+    </header>
+    <main>
+        <!--form.form-container#mainForm>div.input-group*4-->
+        <form action="#" class="form-container" id="mainForm" novalidate>
+            <div class="input-group">
+                <label for="userName">Nome completo<span class="requerido">*</span></label>
+                <input type="text" name="userName" id="userName" placeholder="Nome Completo" required aria-describedby="nameError">
+                <div class="error-message" id="nameError">O nome é obrigatorio</div>
+            </div>
+
+            <div class="input-group">
+                <label for="userNif">NIF<span class="requerido">*</span></label>
+                <input type="text" name="userNif" id="userNif" placeholder="Nif Completo" required aria-describedby="nifError" 
+                    pattern="[0-9]{8}[A-Za-z]">
+                <div class="error-message" id="nifError">O NIF é obrigatorio</div>
+            </div>
+
+            <div class="input-group">
+                <label for="userEmail">Correo electronico<span class="requerido"> *</span></label>
+                <input type="email" id="userEmail" placeholder="E-mail de contacto" required
+                aria-describedby="emailError" />
+                <div class="error-message" id="emailError">O email é obrigatorio</div>
+            </div>
+
+            <div class="input-group">
+                <label for="userType">Tipo de conta<span class="requerido">*</span></label>
+                <select name="userType" id="userType">
+                    <button>
+                        <span aria-hidden="true">
+                            <selectedcontent>Selecciona unha opción</selectedcontent>
+                        </span>
+                        <span class="arrow">
+                            <img src="https://www.svgrepo.com/download/80156/down-arrow.svg".alt="">
+                    </span>
+                    </button>
+                    <option value="" disabled selected>Selecciona unha opción</option>
+                    <option value="student">Estudante</option>
+                    <option value="teacher">Profesor</option>
+                    <option value="professional">Profesional</option>
+            </select>
+            <div class="error-message" id="typeError">Selecciona un tipo de usuario</div>
+            </div>
+
+            <div class="input-group">
+                <label for="userBio">Biografía</label>
+                <textarea id="userBio" rows="3" placeholder="Descríbete brevemente ... "></textarea>
+            </div>
+
+            <small>Os campos con <span class="requerido"><b>*</b></span> son obrigatorios</small>
+            <br>
+
+            <button type="submit">Rexistrarse</button>
+        </form>
+    </main>
+    <footer>
+        <h3>CodeSensei<sup>&reg;</sup></sp></h3>
+        <p>&copy; 2026 Todos os dereitos reservados. </p>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+
+
+</html>
